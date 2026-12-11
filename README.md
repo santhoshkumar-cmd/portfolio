@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SANTHOSH KUMAR — 2D Personal Developer Portfolio
 
 Modern, responsive 2D personal developer portfolio website for **SANTHOSH KUMAR**, a second-year Computer Science and Engineering student at Ramco Institute of Technology exploring software development, web technologies, and n8n workflow automation.
@@ -48,3 +49,7 @@ public/assets/SANTHOSH_KUMAR_Resume.pdf
 ---
 
 Built by **SANTHOSH KUMAR**.
+=======
+# portfolio
+student portfolio consist of educational qualification, projects, etc.
+>>>>>>> e47937dc03c1df701fc7712e9fa0bc136e94f2fa
